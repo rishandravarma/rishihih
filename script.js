@@ -1,4 +1,4 @@
-
+// your code goes here
 const form = document.getElementById("myForm");
 const successMsg = document.getElementById("successMsg");
 
@@ -77,9 +77,10 @@ form.addEventListener("submit", function (e) {
     isValid = false;
   }
 
-  // Success
+  // ✅ Success with alert
   if (isValid) {
-    successMsg.textContent = "Form submitted successfully!";
+    alert("Form submitted successfully!");
+    successMsg.textContent = ""; // optional: clear any message
     form.reset();
   }
 });
